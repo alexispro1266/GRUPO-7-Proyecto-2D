@@ -1,0 +1,1324 @@
+11
+=== PAG 1
+ 
+ 
+ 
+ 
+Consigna para Proyecto Final 
+ 
+1. Logro a evaluar:  
+Al finalizar el curso, el estudiante aplica los fundamentos del electromagnetismo en la 
+resolución de problemas del campo de la ingeniería. 
+ 
+2. Indicación general: 
+Evaluación Flexible. Desarrollarás un proyecto que te permitirá demostrar tu dominio teórico, 
+capacidad experimental y, sobre todo, tu creatividad. Diseñarás un dispositivo funcional que 
+aplique un principio electromagnético específico abordado en el curso, con el propósito de 
+resolver una problemática real del campo de la ingeniería. 
+Este proyecto será presentado mediante un artículo de investigación (paper), en el que 
+describirás el diseño del dispositivo, su fundamentación teórica, el proceso de validación y 
+los resultados obtenidos. 
+3. Indicaciones específicas: 
+La evaluación consistirá en la entrega del artículo de investigación (paper) en formato PDF, 
+a través de la plataforma virtual de aprendizaje. También deberás realizar una sustentación 
+oral con apoyo visual que resuma el proyecto, y presentar el prototipo del dispositivo de 
+forma física. Si no es posible realizar la demostración en vivo, podrás presentarla mediante 
+un video u otro formato audiovisual. 
+ 
+Para el desarrollo del artículo de investigación (paper), deberás considerar los 
+siguientes puntos clave: 
+• 
+El título deberá ser coherente y precisar el enfoque del trabajo. Asegúrate de que el 
+título incluya un verbo que exprese la acción principal, identifique el fenómeno 
+electromagnético o dispositivo trabajado y mencione su aplicación en el contexto de 
+la ingeniería. 
+• 
+En la introducción, deberás desarrollar una problemática real vinculada al campo 
+de la ingeniería, relacionada con un principio del electromagnetismo. Esta sección 
+debe dejar claro por qué es relevante abordar dicha problemática y qué propósito 
+persigue tu propuesta. 
+
+=== PAG 2
+• 
+En la introducción, deberás definir de manera clara los alcances y limitaciones del 
+proyecto. Estos deben guardar coherencia con la problemática identificada y 
+delimitar tanto lo que abarca tu propuesta como los aspectos que no serán 
+abordados. 
+• 
+En la introducción, los objetivos de investigación deberán estar alineados con el 
+problema planteado. Se requiere al menos un objetivo general y tres específicos. El 
+objetivo general debe reflejar la finalidad del proyecto, mientras que los objetivos 
+específicos deben ser medibles, alcanzables y al menos uno debe abordar un 
+aspecto cualitativo. 
+• 
+En la introducción, deberás identificar al menos tres antecedentes relevantes y 
+actualizados (con una antigüedad no mayor a cinco años), que estén directamente 
+relacionados con la problemática. A partir de estos antecedentes, deberás extraer 
+información clave y establecer conexiones que respalden tu propuesta. 
+• 
+En la introducción, deberás desarrollar el marco teórico que incluya una 
+descripción clara de los principios físicos relacionados con el proyecto. Deberás 
+presentar las ecuaciones correspondientes utilizando un editor de ecuaciones, e 
+identificar las variables involucradas, incluyendo sus unidades según el Sistema 
+Internacional (SI). 
+• 
+En la sección metodológica, deberás explicar cómo se diseñó y construyó el 
+prototipo del dispositivo. Esto incluye el uso de software de diseño, la elaboración 
+de planos técnicos conforme a normas de dibujo, la descripción del procedimiento 
+seguido y una tabla detallada con los materiales e instrumentos utilizados, junto con 
+su presupuesto estimado. También deberás realizar experimentos o simulaciones 
+para validar el funcionamiento de tu propuesta, y explicar cómo estos procesos 
+aportan evidencia del cumplimiento de los objetivos del proyecto. 
+• 
+En la sección de resultados, la presentación de los resultados deberá estar 
+organizada mediante tablas y/o gráficos que incluyan los cálculos realizados. 
+Además, deberás interpretar los resultados relacionándolos con el fenómeno físico 
+observado y discutirlos en comparación con estudios previos o escenarios 
+alternativos del propio proyecto. 
+• 
+Las conclusiones deberán establecer una relación directa entre los resultados 
+obtenidos, los objetivos y los principios físicos aplicados. Asimismo, deberás 
+proponer recomendaciones pertinentes, orientadas a futuras investigaciones y 
+posibles mejoras en el dispositivo, la fundamentación teórica o los análisis 
+realizados, considerando también las limitaciones del proyecto. 
+
+=== PAG 3
+ 
+• 
+Aplicarás las normas APA tanto en el formato del documento como en la citación 
+de fuentes. Esto incluye el uso del interlineado, tipo y tamaño de fuente, márgenes 
+y sangrías, así como la citación de fuentes dentro del texto, la elaboración de la lista 
+de referencias bibliográficas, y la presentación y referenciación de figuras y tablas.  
+• 
+Incluirás al menos tres fuentes académicas provenientes de la base de datos de la 
+institución. 
+• 
+Incluirás un apartado de anexos que complemente la información del artículo. Este 
+deberá contener los planos técnicos del dispositivo, el enlace al video de 
+demostración de su funcionamiento, así como fotos o videos que evidencien el 
+proceso de construcción del prototipo. Asegúrate de organizar los anexos de forma 
+sistemática y referenciarlos dentro del cuerpo del documento. 
+ 
+Para el diseño del prototipo del dispositivo, deberás considerar los siguientes puntos 
+clave: 
+• 
+El diseño del dispositivo debe ser funcional y estético.  
+• 
+Se espera que el prototipo cumpla con el propósito del proyecto, evidencie el 
+fenómeno físico trabajado y aplique los principios físicos del electromagnetismo de 
+forma precisa y original.  
+• 
+Su presentación debe estar organizada, con un acabado limpio y componentes 
+dispuestos de manera clara, y evidenciando la aplicación de fundamentos del 
+electromagnetismo. 
+ 
+Consideraciones formales del documento escrito: 
+• 
+Seguir la estructura especificada en los Anexos. 
+• 
+Entregar el documento en formato PDF, a través de la plataforma virtual de 
+aprendizaje. 
+• 
+Aplicar las normas APA tanto en el formato del texto como en la citación de fuentes. 
+ 
+Consideraciones para la sustentación oral: 
+• 
+Utilizar una presentación en formato PowerPoint (o similar), que sirva como apoyo 
+visual y resuma los principales aspectos del proyecto. 
+• 
+La duración de la exposición será de aproximadamente 20 minutos por grupo. 
+• 
+Todos los integrantes del equipo deberán participar activamente en la exposición, 
+demostrando dominio de su proyecto. 
+• 
+La vestimenta deberá ser formal y apropiada para la ocasión. 
+
+=== PAG 4
+• 
+Durante la sustentación, el grupo deberá responder con fundamento a las 
+preguntas del docente. 
+• 
+Deberás demostrar el funcionamiento del prototipo del dispositivo, ya sea de forma 
+presencial o mediante material audiovisual. 
+ 
+4. Recomendaciones 
+• 
+Incorpora las retroalimentaciones y sugerencias de mejora realizadas por tu 
+docente durante la presentación del avance del proyecto. 
+• 
+Revisa los materiales trabajados a lo largo del curso, disponibles en la plataforma 
+virtual de aprendizaje. 
+• 
+Consulta las fuentes disponibles en la biblioteca virtual de la UTP. 
+• 
+Verifica que todos los archivos requeridos hayan sido correctamente cargados en la 
+plataforma virtual de aprendizaje. 
+• 
+Si tienes dudas, no dudes en comunicarte con tu docente. 
+• 
+Considera la bibliografía básica y complementaria incluida en el sílabo, así como la 
+sugerida por tu docente. 
+ 
+5. Criterios de evaluación 
+A continuación, podrás encontrar la rúbrica de evaluación con la que será evaluada la 
+actividad. Recuerda que también puedes encontrarla en la plataforma virtual de aprendizaje. 
+Asegúrate de leerla antes de realizar la actividad. 
+ 
+6. Anexos 
+Anexo 1: Estructura final del artículo de investigación (paper) 
+1. Título y nombre de los estudiantes  
+2. Resumen (incluye palabras clave) 
+3. Introducción 
+a. Descripción del problema 
+b. Alcances y limitaciones 
+c. Objetivos (mínimo 1 general y 3 específicos) 
+d. Antecedentes (mínimo 3 y de máximo 5 años de antigüedad) 
+e. Marco teórico 
+4. Metodología 
+a. Diseño del dispositivo 
+b. Materiales e instrumentos (incluir presupuesto) 
+
+=== PAG 5
+ 
+c. Procedimientos 
+5. Resultados 
+6. Conclusiones y recomendaciones 
+7. Bibliografía  
+8. Anexos 
+a. Planos del dispositivo  
+b. Enlace al video de demostración 
+c. Fotos o videos evidencia de la construcción del prototipo del dispositivo 
+ 
+Anexo 2: Formato de título del artículo de investigación (paper) 
+(Título en castellano) 
+ XXXX XXXXX 
+ Filiación: se escribe el primer nombre, primer apellido y primera letra del segundo apellido 
+ Xxxx V. (1), xxxxx P. (1). 
+ (1) Estudiantes de X° ciclo de ingeniería xxxxx, UTP 
+ 
+ 
+A tomar en cuenta en caso de plagio:  
+“Todo acto de copiar, intentarlo o dejar copiar, durante una prueba, examen, 
+práctica, trabajo o cualquier asignación académica, usando tanto el medio físico 
+como el electrónico, se encuentra normado en el Reglamento de Estudios y el 
+Reglamento de Disciplina del Estudiante vigentes en el Portal de Transparencia y/o 
+en el Portal del Estudiante” 
+
+=== PAG 6
+RÚBRICA DE PROYECTO FINAL 
+ 
+Criterio  
+Definición del 
+criterio 
+Estándar esperado    
+En proceso 2  
+En proceso 1 
+Inicial  
+Planteamiento del 
+proyecto de 
+investigación 
+Se califica la 
+coherencia del 
+planteamiento 
+del proyecto de 
+investigación, a 
+través del título, 
+la formulación 
+del problema, 
+los objetivos, y 
+la definición de 
+alcances y 
+limitaciones. 
+ 
+El 
+planteamiento 
+del 
+proyecto de investigación 
+cumple con los siguientes 
+aspectos: 
+-El título es claro, coherente 
+y refleja con precisión la 
+acción, 
+el 
+fenómeno 
+electromagnético 
+y 
+su 
+aplicación.  
+-Se 
+basa 
+en 
+una 
+problemática de ingeniería 
+relacionada 
+con 
+el 
+electromagnetismo. 
+-Incluye 
+alcances 
+y 
+limitaciones coherentes con 
+la problemática. 
+- Los objetivos incluyen al 
+menos un objetivo general y 
+tres específicos, alineados 
+con la problemática, siendo 
+al menos uno de enfoque 
+cualitativo. 
+El 
+planteamiento 
+del 
+proyecto de investigación 
+cumple 
+con 
+3 
+de 
+los 
+siguientes aspectos: 
+-El título es claro, coherente 
+y refleja con precisión la 
+acción, 
+el 
+fenómeno 
+electromagnético 
+y 
+su 
+aplicación.  
+-Se 
+basa 
+en 
+una 
+problemática de ingeniería 
+relacionada 
+con 
+el 
+electromagnetismo. 
+-Incluye 
+alcances 
+y 
+limitaciones coherentes con 
+la problemática. 
+- Los objetivos incluyen al 
+menos un objetivo general y 
+tres específicos, alineados 
+con la problemática, siendo 
+al menos uno de enfoque 
+cualitativo. 
+El 
+planteamiento 
+del 
+proyecto de investigación 
+cumple 
+con 
+2 
+de 
+los 
+siguientes aspectos: 
+-El título es claro, coherente 
+y refleja con precisión la 
+acción, 
+el 
+fenómeno 
+electromagnético 
+y 
+su 
+aplicación.  
+-Se 
+basa 
+en 
+una 
+problemática de ingeniería 
+relacionada 
+con 
+el 
+electromagnetismo. 
+-Incluye 
+alcances 
+y 
+limitaciones coherentes con 
+la problemática. 
+- Los objetivos incluyen al 
+menos un objetivo general y 
+tres específicos, alineados 
+con la problemática, siendo 
+al menos uno de enfoque 
+cualitativo. 
+El 
+planteamiento 
+del 
+proyecto de investigación 
+cumple 
+con 
+1 
+de 
+los 
+siguientes aspectos: 
+-El título es claro, coherente 
+y refleja con precisión la 
+acción, 
+el 
+fenómeno 
+electromagnético 
+y 
+su 
+aplicación.  
+-Se 
+basa 
+en 
+una 
+problemática de ingeniería 
+relacionada 
+con 
+el 
+electromagnetismo. 
+-Incluye 
+alcances 
+y 
+limitaciones coherentes con 
+la problemática. 
+- Los objetivos incluyen al 
+menos un objetivo general y 
+tres específicos, alineados 
+con la problemática, siendo 
+al menos uno de enfoque 
+cualitativo. 
+2 
+1.5 
+1 
+0.5 
+
+=== PAG 7
+ 
+Fundamentación 
+teórica 
+Se califica que la 
+fundamentación 
+teórica del 
+proyecto incluya 
+al menos tres 
+antecedentes 
+relevantes 
+vinculados con la 
+problemática, y 
+desarrolle un 
+marco teórico que 
+describa los 
+principios físicos 
+involucrados, 
+presente las 
+ecuaciones 
+correspondientes 
+e identifique las 
+variables con sus 
+unidades según el 
+Sistema 
+Internacional (SI). 
+La fundamentación teórica 
+del 
+proyecto 
+de 
+investigación cumple con los 
+siguientes aspectos: 
+- Presenta al menos tres 
+antecedentes relevantes y 
+actualizados. 
+-Establece 
+una 
+relación 
+entre los antecedentes y la 
+problemática planteada. 
+-Describe 
+los 
+principios 
+físicos relacionados con el 
+proyecto en el marco teórico. 
+-Incluye 
+las 
+ecuaciones 
+correspondientes e identifica 
+las 
+variables 
+con 
+sus 
+unidades según el Sistema 
+Internacional (SI). 
+La fundamentación teórica 
+del proyecto de 
+investigación cumple con 3 
+de los siguientes aspectos: 
+- Presenta al menos tres 
+antecedentes relevantes y 
+actualizados. 
+-Establece 
+una 
+relación 
+entre los antecedentes y la 
+problemática planteada. 
+-Describe 
+los 
+principios 
+físicos relacionados con el 
+proyecto 
+en 
+el 
+marco 
+teórico. 
+-Incluye 
+las 
+ecuaciones 
+correspondientes 
+e 
+identifica las variables con 
+sus 
+unidades 
+según 
+el 
+Sistema Internacional (SI). 
+La fundamentación teórica 
+del proyecto de 
+investigación cumple con 2 
+de los siguientes aspectos: 
+- Presenta al menos tres 
+antecedentes relevantes y 
+actualizados. 
+-Establece 
+una 
+relación 
+entre los antecedentes y la 
+problemática planteada. 
+-Describe 
+los 
+principios 
+físicos relacionados con el 
+proyecto 
+en 
+el 
+marco 
+teórico. 
+-Incluye 
+las 
+ecuaciones 
+correspondientes 
+e 
+identifica las variables con 
+sus 
+unidades 
+según 
+el 
+Sistema Internacional (SI). 
+La fundamentación teórica 
+del proyecto de 
+investigación cumple con 1 
+de los siguientes aspectos: 
+- Presenta al menos tres 
+antecedentes relevantes y 
+actualizados. 
+-Establece 
+una 
+relación 
+entre los antecedentes y la 
+problemática planteada. 
+-Describe 
+los 
+principios 
+físicos relacionados con el 
+proyecto 
+en 
+el 
+marco 
+teórico. 
+-Incluye 
+las 
+ecuaciones 
+correspondientes 
+e 
+identifica las variables con 
+sus 
+unidades 
+según 
+el 
+Sistema Internacional (SI). 
+2.5 
+1.5 
+1 
+0.5 
+ 
+ 
+ 
+ 
+Redacción de la 
+metodología 
+Se califica que la 
+redacción de la 
+metodología 
+cumpla con 
+describir el diseño 
+del dispositivo, el 
+uso de software y 
+planos técnicos, 
+los materiales con 
+su presupuesto y 
+el procedimiento 
+seguido para su 
+elaboración. 
+La 
+redacción 
+de 
+la 
+metodología 
+del 
+artículo 
+cumple con los siguientes 
+aspectos: 
+-Indica el software utilizado 
+para elaborar el diseño del 
+prototipo del dispositivo. 
+-Incluye planos técnicos de 
+acuerdo con las normas de 
+dibujo. 
+-Redacta 
+en 
+orden 
+la 
+secuencia del método a 
+seguir. 
+-Describe los materiales e 
+instrumentos 
+necesarios, 
+junto con su presupuesto, 
+presentado en una tabla. 
+-Explica el procedimiento 
+desarrollado 
+para 
+la 
+La 
+redacción 
+de 
+la 
+metodología 
+del 
+artículo 
+cumple 
+con 
+3 
+de 
+los 
+siguientes aspectos: 
+-Indica el software utilizado 
+para elaborar el diseño del 
+prototipo del dispositivo. 
+-Incluye planos técnicos de 
+acuerdo con las normas de 
+dibujo. 
+-Redacta 
+en 
+orden 
+la 
+secuencia del método a 
+seguir. 
+-Describe los materiales e 
+instrumentos 
+necesarios, 
+junto con su presupuesto, 
+presentado en una tabla. 
+-Explica el procedimiento 
+desarrollado 
+para 
+la 
+La 
+redacción 
+de 
+la 
+metodología 
+del 
+artículo 
+cumple 
+con 
+2 
+de 
+los 
+siguientes aspectos: 
+-Indica el software utilizado 
+para elaborar el diseño del 
+prototipo del dispositivo. 
+-Incluye planos técnicos de 
+acuerdo con las normas de 
+dibujo. 
+-Redacta 
+en 
+orden 
+la 
+secuencia del método a 
+seguir. 
+-Describe los materiales e 
+instrumentos 
+necesarios, 
+junto con su presupuesto, 
+presentado en una tabla. 
+-Explica el procedimiento 
+desarrollado 
+para 
+la 
+La 
+redacción 
+de 
+la 
+metodología 
+del 
+artículo 
+cumple 
+con 
+1 
+de 
+los 
+siguientes aspectos: 
+-Indica el software utilizado 
+para elaborar el diseño del 
+prototipo del dispositivo. 
+-Incluye planos técnicos de 
+acuerdo con las normas de 
+dibujo. 
+-Redacta 
+en 
+orden 
+la 
+secuencia del método a 
+seguir. 
+-Describe los materiales e 
+instrumentos 
+necesarios, 
+junto con su presupuesto, 
+presentado en una tabla. 
+-Explica el procedimiento 
+desarrollado 
+para 
+la 
+
+=== PAG 8
+construcción del prototipo 
+del dispositivo. 
+construcción del prototipo 
+del dispositivo. 
+construcción del prototipo 
+del dispositivo. 
+construcción del prototipo 
+del dispositivo. 
+3 
+2 
+1 
+0.5 
+ 
+ 
+ 
+ 
+ 
+Presentación y 
+discusión de los 
+resultados 
+Se califica que la 
+presentación de 
+los resultados sea 
+coherente con los 
+objetivos del 
+proyecto de 
+investigación, que 
+esté organizada 
+mediante tablas 
+y/o gráficos con 
+cálculos 
+relevantes, e 
+incluya la 
+interpretación del 
+fenómeno físico y 
+la comparación 
+con estudios 
+previos y distintos 
+escenarios del 
+propio proyecto. 
+La 
+presentación 
+de 
+los 
+resultados es coherente con 
+los objetivos del proyecto de 
+investigación. 
+La 
+información está organizada 
+mediante tablas y/o gráficos 
+que incluyen los cálculos 
+realizados. 
+Además, 
+se 
+incluye una interpretación 
+coherente con el fenómeno 
+físico 
+observado 
+y 
+una 
+discusión que compara los 
+resultados 
+con 
+estudios 
+previos 
+y 
+diferentes 
+escenarios 
+del 
+propio 
+proyecto. 
+La 
+presentación 
+de 
+los 
+resultados es coherente con 
+los objetivos del proyecto de 
+investigación. 
+La 
+información está organizada 
+mediante tablas y/o gráficos 
+que incluyen los cálculos 
+realizados. 
+Además, 
+se 
+incluye una interpretación 
+coherente con el fenómeno 
+físico observado, pero la 
+discusión 
+no 
+contempla 
+comparaciones 
+con 
+estudios 
+previos 
+o 
+escenarios alternativos. 
+La 
+presentación 
+de 
+los 
+resultados es coherente con 
+los objetivos del proyecto de 
+investigación. 
+La 
+información está organizada 
+mediante tablas y/o gráficos 
+que incluyen los cálculos 
+realizados. Pero, no se 
+desarrolla 
+una 
+interpretación ni discusión 
+de los resultados 
+ 
+La 
+presentación 
+de 
+los 
+resultados es coherente con 
+los 
+objetivos 
+planteados 
+para 
+el 
+proyecto 
+de 
+investigación, pero carece 
+de organización, no incluyen 
+tablas, gráficos o cálculos 
+relevantes. 
+ 
+3 
+2 
+1 
+0.5 
+
+=== PAG 9
+ 
+Redacción de 
+conclusiones y 
+recomendaciones 
+Se califica que las 
+conclusiones sean 
+específicas y 
+relacionen 
+directamente los 
+resultados con los 
+objetivos y 
+principios físicos, y 
+que las 
+recomendaciones 
+sean pertinentes y 
+estén orientadas a 
+futuras 
+investigaciones y a 
+mejoras en el 
+propio proyecto. 
+Las conclusiones son 
+específicas y establecen 
+una relación directa entre 
+los resultados obtenidos, los 
+objetivos planteados y los 
+principios físicos aplicados. 
+Además, las 
+recomendaciones son 
+pertinentes y están 
+orientadas a futuras 
+investigaciones y a mejoras 
+en el propio proyecto 
+(diseño del dispositivo, 
+fundamentación teórica, 
+análisis realizados, entre 
+otros), considerando las 
+limitaciones identificadas. 
+Las conclusiones son 
+específicas y establecen 
+una relación directa entre 
+los resultados obtenidos y 
+los objetivos planteados o 
+los principios físicos 
+aplicados. Además, las 
+recomendaciones están 
+orientadas a futuras 
+investigaciones y a mejoras 
+en el propio proyecto 
+(diseño del dispositivo, 
+fundamentación teórica, 
+análisis realizados, entre 
+otros), pero no consideran 
+las limitaciones 
+identificadas. 
+Las conclusiones 
+establecen relaciones entre 
+los resultados obtenidos y 
+los objetivos planteados o 
+los principios físicos 
+aplicados. Además, las 
+recomendaciones solo 
+están orientadas a futuras 
+investigaciones, sin 
+considerar mejoras en el 
+propio proyecto. 
+Las conclusiones no 
+establecen relaciones entre 
+los resultados obtenidos y 
+los objetivos planteados o 
+los principios físicos 
+aplicados. Además, las 
+recomendaciones no están 
+orientadas a futuras 
+investigaciones. 
+3 
+2 
+1 
+0.5 
+Diseño del 
+prototipo del 
+dispositivo 
+Se califica que el 
+diseño del 
+prototipo del 
+dispositivo sea 
+funcional, estético 
+y esté 
+fundamentado en 
+los principios 
+físicos 
+correspondientes 
+al proyecto, 
+aplicados sin fallas 
+y con originalidad. 
+El diseño del prototipo del 
+dispositivo cumple con los 
+siguientes aspectos: 
+- Funcionalidad: realiza la 
+función correspondiente y 
+evidencia el fenómeno 
+físico. 
+-Estética: Presenta un 
+acabado limpio y una 
+disposición que facilita su 
+manipulación. 
+- Se basa en principios del 
+electromagnetismo u otros 
+pertinentes al proyecto. 
+- Los principios físicos se 
+aplican sin errores y de 
+manera original. 
+El diseño del prototipo del 
+dispositivo cumple con 3 
+de los siguientes 
+aspectos: 
+- Funcionalidad: realiza la 
+función correspondiente y 
+evidencia el fenómeno 
+físico. 
+-Estética: Presenta un 
+acabado limpio y una 
+disposición que facilita su 
+manipulación. 
+- Se basa en principios del 
+electromagnetismo u otros 
+pertinentes al proyecto. 
+- Los principios físicos se 
+aplican sin errores y de 
+manera original. 
+ 
+El diseño del prototipo del 
+dispositivo cumple con 2 
+de los siguientes 
+aspectos: 
+- Funcionalidad: realiza la 
+función correspondiente y 
+evidencia el fenómeno 
+físico. 
+-Estética: Presenta un 
+acabado limpio y una 
+disposición que facilita su 
+manipulación. 
+- Se basa en principios del 
+electromagnetismo u otros 
+pertinentes al proyecto. 
+- Los principios físicos se 
+aplican sin errores y de 
+manera original. 
+ 
+El diseño del prototipo del 
+dispositivo cumple con 1 
+de los siguientes 
+aspectos: 
+- Funcionalidad: realiza la 
+función correspondiente y 
+evidencia el fenómeno 
+físico. 
+-Estética: Presenta un 
+acabado limpio y una 
+disposición que facilita su 
+manipulación. 
+- Se basa en principios del 
+electromagnetismo u otros 
+pertinentes al proyecto. 
+- Los principios físicos se 
+aplican sin errores y de 
+manera original. 
+ 
+2 
+1.5 
+1 
+0.5 
+
+=== PAG 10
+Sustentación del 
+proyecto 
+Se califica que el 
+grupo sustente su 
+proyecto 
+presentando una 
+síntesis de los 
+aspectos más 
+relevantes del 
+artículo de 
+investigación, 
+respondiendo con 
+fundamentos 
+teóricos y 
+empíricos a las 
+preguntas del 
+docente, 
+demostrando el 
+funcionamiento del 
+dispositivo y 
+respetando el 
+tiempo 
+establecido. 
+El 
+grupo 
+sustenta 
+su 
+proyecto, cumpliendo con 
+los siguientes puntos: 
+- Presentar una síntesis de 
+los 
+aspectos 
+más 
+relevantes del artículo de 
+investigación (paper). 
+-Responder 
+con 
+fundamentos teóricos y 
+empíricos a las preguntas 
+del docente, relacionando 
+los conceptos con los 
+resultados obtenidos. 
+-Demostrar 
+el 
+funcionamiento 
+del 
+dispositivo, ya sea de 
+forma 
+presencial 
+o 
+mediante 
+material 
+audiovisual. 
+-Respetar 
+el 
+tiempo 
+establecido. 
+El 
+grupo 
+sustenta 
+su 
+proyecto, cumpliendo con 
+3 de los siguientes puntos: 
+- Presentar una síntesis 
+de 
+los 
+aspectos 
+más 
+relevantes del artículo de 
+investigación (paper). 
+-Responder 
+con 
+fundamentos teóricos y 
+empíricos a las preguntas 
+del docente, relacionando 
+los conceptos con los 
+resultados obtenidos. 
+-Demostrar 
+el 
+funcionamiento 
+del 
+dispositivo, ya sea de 
+forma 
+presencial 
+o 
+mediante 
+material 
+audiovisual. 
+-Respetar 
+el 
+tiempo 
+establecido. 
+El 
+grupo 
+sustenta 
+su 
+proyecto, cumpliendo con 
+2 de los siguientes puntos: 
+- Presentar una síntesis 
+de 
+los 
+aspectos 
+más 
+relevantes del artículo de 
+investigación (paper). 
+-Responder 
+con 
+fundamentos teóricos y 
+empíricos a las preguntas 
+del docente, relacionando 
+los conceptos con los 
+resultados obtenidos. 
+-Demostrar 
+el 
+funcionamiento 
+del 
+dispositivo, ya sea de 
+forma 
+presencial 
+o 
+mediante 
+material 
+audiovisual. 
+-Respetar 
+el 
+tiempo 
+establecido. 
+El 
+grupo 
+sustenta 
+su 
+proyecto, cumpliendo con 
+1 de los siguientes puntos: 
+- Presentar una síntesis 
+de 
+los 
+aspectos 
+más 
+relevantes del artículo de 
+investigación (paper). 
+-Responder 
+con 
+fundamentos teóricos y 
+empíricos a las preguntas 
+del docente, relacionando 
+los conceptos con los 
+resultados obtenidos. 
+-Demostrar 
+el 
+funcionamiento 
+del 
+dispositivo, ya sea de 
+forma 
+presencial 
+o 
+mediante 
+material 
+audiovisual. 
+-Respetar 
+el 
+tiempo 
+establecido. 
+ 
+2.5 
+2 
+1 
+0.5 
+Uso de normas 
+APA y fuentes 
+académicas 
+Se califica que el 
+artículo de 
+investigación 
+cumpla con el uso 
+de las normas APA 
+en formato, citas, 
+referencias, 
+presentación de 
+figuras y tablas, e 
+incluya al menos 
+tres fuentes de la 
+base de datos de 
+la UTP. 
+El artículo de investigación 
+demuestra el uso de las 
+normas 
+APA 
+en 
+los 
+siguientes aspectos: 
+-Formato 
+general 
+del 
+documento, 
+incluyendo 
+interlineado, tipo y tamaño 
+de 
+fuente, 
+márgenes 
+y 
+sangrías. 
+-Citación de las fuentes 
+dentro del texto. 
+-Elaboración de la lista de 
+referencias bibliográficas. 
+-Presentación 
+y 
+referenciación de figuras y 
+tablas. 
+El artículo de investigación 
+demuestra el uso de las 
+normas APA en 3 de los 
+siguientes aspectos: 
+-Formato 
+general 
+del 
+documento, 
+incluyendo 
+interlineado, tipo y tamaño 
+de 
+fuente, 
+márgenes 
+y 
+sangrías. 
+-Citación de las fuentes 
+dentro del texto. 
+-Elaboración de la lista de 
+referencias bibliográficas. 
+-Presentación 
+y 
+referenciación de figuras y 
+tablas. 
+El artículo de investigación 
+demuestra el uso de las 
+normas APA en 2 de los 
+siguientes aspectos: 
+-Formato 
+general 
+del 
+documento, 
+incluyendo 
+interlineado, tipo y tamaño 
+de 
+fuente, 
+márgenes 
+y 
+sangrías. 
+-Citación de las fuentes 
+dentro del texto. 
+-Elaboración de la lista de 
+referencias bibliográficas. 
+-Presentación 
+y 
+referenciación de figuras y 
+tablas. 
+El artículo de investigación 
+demuestra el uso de las 
+normas APA en 1 de los 
+siguientes aspectos: 
+-Formato 
+general 
+del 
+documento, 
+incluyendo 
+interlineado, tipo y tamaño 
+de 
+fuente, 
+márgenes 
+y 
+sangrías. 
+-Citación de las fuentes 
+dentro del texto. 
+-Elaboración de la lista de 
+referencias bibliográficas. 
+-Presentación 
+y 
+referenciación de figuras y 
+tablas. 
+
+=== PAG 11
+ 
+Además, se incluyen 
+al 
+menos 
+tres 
+fuentes 
+provenientes de la base de 
+datos de la institución. 
+Además, se incluyen al 
+menos 
+dos 
+fuentes 
+provenientes de la base de 
+datos de la institución. 
+Además, se incluyen al 
+menos 
+una 
+fuente 
+proveniente de la base de 
+datos de la institución. 
+Además, se incluyen al 
+menos 
+una 
+fuente 
+proveniente de la base de 
+datos de la institución. 
+ 
+2 
+1.5 
+1 
+0.5 
+ 
+ 
+ 
+ 
+

@@ -1,0 +1,293 @@
+ |  [IMAGEN]
+ | 
+ | Fundamentos de electromagnetismo (100000S2I4)
+ | 
+ | 
+ | 
+ | 
+ | 
+ | AVANCE PROYECTO FINAL 
+ | 
+ | Diseño y simulación de un dispositivo de flotación electromagnética para la remoción de microplásticos en agua.
+ | 
+ |  
+ | Grupo N°: 7 
+ | 
+ | Integrantes: 
+ | 
+ | Cerdan Diaz, Roy
+ | Espinoza Quijano, Gabriel Antony
+ | Gonzaga Mautino Jasselin Milley
+ | Mamani Arriola, Gabriel Alexis
+ | Morales Vilchez, Nehemias Esteban
+ | Querevalú Temoche, Hammer Santiago
+ | Salas Janampa, Jhasury Cecilia
+ | Varillas Sanchez, Milagros Roxanna
+ | 
+ | 
+ | 
+ | 
+ | Docente: 
+ | 
+ | Cruz Olano, Willians Cristhian
+ | 
+ | 
+ | 
+ | 
+ | Perú - Septiembre 2026
+Heading1 | Introducción:
+ | La contaminación por microplásticos se ha convertido en una de las problemáticas ambientales más críticas del siglo XXI debido a su persistencia, tamaño reducido y amplia distribución en ecosistemas acuáticos. Estas partículas, menores a 5 mm, ingresan al medio ambiente principalmente por la fragmentación de plásticos mayores y el uso cotidiano de productos que los liberan de forma directa. Su presencia en ríos, lagos y océanos representa una amenaza para la biodiversidad, ya que pueden ser ingeridos por múltiples especies, acumulándose a lo largo de la cadena trófica y alcanzando incluso al ser humano.
+ | 
+ | Los métodos tradicionales para la remoción de microplásticos, como la filtración mecánica o sedimentación, presentan limitaciones significativas debido al reducido tamaño de estas partículas y su comportamiento dinámico en medios acuáticos. En consecuencia, se requieren soluciones innovadoras que permitan una separación eficiente, sostenible y escalable.
+ | 
+ | El electromagnetismo surge como una alternativa prometedora para abordar esta problemática, especialmente cuando los microplásticos son previamente recubiertos con materiales paramagnéticos. La aplicación de campos magnéticos no uniformes hace posible manipular y desplazar estas partículas sin contacto físico, reduciendo la energía requerida y evitando el empleo de procesos químicos invasivos.
+ | 
+ | En este contexto, el presente proyecto propone el diseño y simulación de un dispositivo de flotación electromagnética capaz de atraer y recolectar microplásticos paramagnéticos dentro de un volumen de agua. A través del uso de software especializado, se evaluará la distribución del campo magnético, el gradiente necesario para generar fuerzas de levitación y el comportamiento dinámico de las partículas. Este estudio busca no solo validar teóricamente la viabilidad del sistema, sino también sentar las bases para futuras implementaciones experimentales e industriales.
+ | 
+Heading2 | a. Descripción del problema 
+ | El presente proyecto consiste en diseñar y simular un dispositivo de flotación electromagnética que permite atraer microplásticos recubiertos con material paramagnético hacia una zona de recolección, usando electroimanes dispuestos estratégicamente. El modelo se puede validar mediante simulaciones en software especializado (ANSYS Maxwell o COMSOL Multiphysics), donde se analizarán:
+ | •Configuración óptima de bobinas
+ | •Magnitud del campo magnético
+ | •Gradiente necesario para generar fuerza de levitación
+ | •Comportamiento de las partículas bajo campo no uniforme
+ | 
+ | El proyecto se desarrolla en fases:
+ | 1.Revisión teórica de los principios electromagnéticos aplicables.
+ | 2.Diseño conceptual del dispositivo.
+ | 3.Modelado fisicomatemático del sistema.
+ | 4.Simulación digital del dispositivo.
+ | 5.Análisis de eficiencia y recomendaciones.
+Heading2 | b. Alcances y limitaciones
+ | Alcances
+ | Diseño y Simulación del Prototipo:El proyecto se centrará en el diseño conceptual de un sistema de flotación electromagnética que aprovecha la fuerza magnética para la recolección de micro plásticos. La validación se llevará a cabo a través de simulaciones en software especializado como COMSOL Multiphysics o ANSYS Maxwell, lo que permite una optimización del diseño sin la necesidad de un prototipo físico inicial.
+ | 
+ | Validación de la Eficiencia de Remoción:Se cuantificará la eficiencia de la separación simulada, evaluando la capacidad de remoción de micro plásticos en función de la intensidad del campo magnético y la geometría del dispositivo.
+ | 
+ | Limitaciones
+ | Entorno Idealizado:La simulación se realizará en un entorno ideal que no considera factores del mundo real como las corrientes de agua, la variación de la salinidad, la presencia de otros contaminantes, y los efectos de la interferencia electromagnética externa.
+ | 
+ | Análisis Económico:El proyecto no incluirá un análisis detallado de la viabilidad económica, ni del costo de fabricación e implementación a gran escala.
+ | 
+ | Proceso de Recubrimiento:No se abordará el proceso químico o físico para recubrir los micro plásticos con el material paramagnético. Se asumirá que este recubrimiento ya ha sido aplicado.
+ | 
+Heading2 | c. Objetivos (mínimo 1 general y 3 específicos)
+ | Objetivo General
+ | Diseñar, optimizar y validar, mediante simulación, un dispositivo de flotación electromagnética para la remoción eficiente de micro plásticos en cuerpos de agua, ofreciendo una solución innovadora a un problema ambiental crítico.
+ | 
+ | Objetivos Específicos
+ | Determinar la configuración óptima de los electroimanes (bobinas) que maximice la fuerza de levitación sobre las partículas de micro plástico a una distancia de 1cm en la simulación.
+ | Cuantificar la eficiencia energética del sistema, midiendo la potencia de entrada requerida para generar el campo magnético necesario y evaluando la relación entre la energía consumida y la cantidad de contaminante removido.
+ | Evaluar la escalabilidad y sostenibilidad (aspecto cualitativo) del diseño propuesto, considerando su potencial para una implementación industrial y su bajo impacto ambiental en comparación con los métodos actuales.
+ | 
+Heading2 | d. Antecedentes (mínimo 3 y de máximo 5 años de antigüedad)
+ | Nomura et al. (2022). Los autores desarrollaron un método para separar microplásticos presentes en agua de mar mediante fuerza electromagnética. El estudio utilizó agua de mar simulada y generó una fuerza de Lorentz para controlar el movimiento de las partículas plásticas. Los experimentos permitieron comprobar el principio básico de separación mediante fuerzas electromagnéticas. Este antecedente se relaciona directamente con el presente proyecto, ya que demuestra la posibilidad de utilizar el electromagnetismo para controlar y separar microplásticos en un medio acuático.
+ | Zhang et al. (2023). Los investigadores estudiaron la remoción de microplásticos de PVC mediante un filtro magnético de alto gradiente. Para ello, utilizaron partículas de Fe₃O₄ que se adhirieron a la superficie de los microplásticos, formando agregados con propiedades magnéticas. El sistema alcanzó campos magnéticos de 4–8 T cerca de las matrices magnéticas y obtuvo una eficiencia de remoción de hasta 100 % bajo determinadas condiciones. Este trabajo demuestra que la incorporación de material magnético permite atraer y separar microplásticos mediante un campo magnético.
+ | Gaß et al. (2024). Los autores investigaron la remoción magnética de microplásticos y nanoplásticos presentes en agua utilizando nanopartículas superparamagnéticas de óxido de hierro (SPIONs). Se analizaron partículas con tamaños entre 100 nm y 100 µm, observándose que las nanopartículas magnéticas podían formar agregados con los contaminantes y facilitar su recuperación mediante un imán. Los resultados demostraron que el tamaño de las partículas influye en la eficiencia de la separación magnética. Este estudio sirve como fundamento para considerar el uso de material magnético y analizar mediante simulación la fuerza necesaria para atraer las partículas hacia la zona de recolección.
+Heading2 | e. Marco teórico
+ | El proyecto se sustenta en los principios de la Inducción Electromagnética y la fuerza magnética sobre materiales paramagnéticos. La estrategia consiste en recubrir las partículas plásticas con un material paramagnético para que puedan ser atraídas y manipuladas por un campo magnético externo.
+ | Fuerza Magnética sobre un Dipolo Magnético
+ | La interacción entre las partículas paramagnéticas y el campo magnético se describe mediante la fuerza ejercida sobre un dipolo magnético en un campo no uniforme. La fuerza general se expresa como:
+ | F=∇(m⋅B)
+ | 
+ | Para un material paramagnético, el momento magnético inducido es directamente proporcional al campo magnético externo:
+ | m=χmVB/μ0
+ | 
+ | Es la susceptibilidad magnética del material y V su volumen. Esto nos lleva a la siguiente expresión para la fuerza: [IMAGEN]
+ | 
+ | Esta fórmula es fundamental ya que indica que la fuerza de atracción es proporcional al gradiente del cuadrado del campo magnético. En la simulación, se optimizará la geometría de los electroimanes para generar un gradiente de campo (∇) lo suficientemente fuerte para levantar y mover las partículas recubiertas.
+ | 
+ | Símbolo
+ | Descripción
+ | Unidad (SI)
+ | F
+ | Vector de Fuerza Magnética
+ | Newton (N)
+ | ∇
+ | Operador Gradiente (Vectorial)
+ | 1/metro (1/m)
+ | m
+ | Momento magnético inducido
+ | Ampere por metro cuadrado (A⋅m2)
+ | B
+ | Densidad de flujo magnético
+ | Tesla (T)
+ | Xm
+ | Susceptibilidad magnética del materia
+ | Adimensional
+ | μ0
+ | Permeabilidad magnética del vacío
+ | Henry por metro (H/m)
+ | 
+ | Generación del Campo Magnético (Electroimán)
+ | El campo magnético (B) requerido se generará mediante un electroimán. En el caso ideal de un solenoide infinito, la densidad de flujo magnético en su centro es:
+ | B=μ0nI
+ | Donde n es el número de espiras por unidad de longitud e I es la corriente que pasa por las bobinas. En la simulación, se utilizarán estas variables para ajustar la potencia del campo magnético y así ejercer la fuerza necesaria sobre los micro plásticos.
+ | Símbolo
+ | Descripción
+ | Unidad (SI)
+ | B
+ | Densidad de flujo magnético
+ | Tesla (T)
+ | μ0
+ | Permeabilidad magnética del vacío
+ | Henry por metro (H/m)
+ | n
+ | Densidad de espiras
+ | 1/metro (1/m)
+ | I
+ | Corriente eléctrica
+ | Ampere (A)
+ | 
+ | Simulación
+ | Las simulaciones electromagnéticas representan el núcleo analítico de este proyecto, permitiendo estudiar de forma virtual el comportamiento de un dispositivo de flotación electromagnética aplicado a la remoción de microplásticos. Para ello, se emplea el software COMSOL Multiphysics, que permite resolver ecuaciones de Maxwell bajo condiciones de frontera específicas y modelar tanto la distribución del campo magnético como la fuerza ejercida sobre partículas paramagnéticas
+ | Objetivo de la simulación
+ | El objetivo principal de la simulación es determinar el gradiente del campo magnético generado por una bobina alimentada por corriente continua, evaluar su intensidad en función de la corriente y la distancia, y verificar si la magnitud de la fuerza magnética es suficiente para contrarrestar el peso de una partícula de microplástico recubierta con material paramagnético.
+ | Modelo físico considerado
+ | Se plantea un modelo tridimensional compuesto por:
+ | •Un solenoide de cobre con núcleo de aire.
+ | •Un dominio fluido circundante que representa el agua.
+ | •Una partícula paramagnética de radio 1 mm.
+ | El análisis se realiza bajo condiciones estacionarias, considerando que los efectos dinámicos (flujo de agua, turbulencias) no alteran significativamente el campo magnético. La simulación busca determinar las regiones donde la fuerza magnética es capaz de atraer y elevar las partículas.
+ | Parámetros base del sistema
+ | Parámetro
+ | Símbolo
+ | Valor
+ | Unidad
+ | Descripción
+ | Longitud del solenoide
+ | L
+ | 0.1
+ | m
+ | Bobina tipo laboratorio
+ | Número de espiras
+ | N
+ | 1000
+ | vueltas
+ | Alta densidad de bobinado
+ | Corriente eléctrica
+ | I
+ | 1 – 3
+ | A
+ | Corriente de excitación
+ | Radio de la partícula
+ | r_p
+ | 1
+ | mm
+ | Tamaño medio de microplástico
+ | Susceptibilidad magnética
+ | χ_m
+ | 0.5
+ | -
+ | Material paramagnético fuerte
+ | Permeabilidad del vacío
+ | μ_0
+ | 4π×10⁻⁷
+ | H/m
+ | Constante física
+ | Distancia de observación
+ | z
+ | 0.01
+ | m
+ | Separación partícula–bobina
+ | 
+ | El volumen de la partícula se calcula como: [IMAGEN]
+ | 
+ | Ejercicio 1 – Influencia de la Corriente en la Fuerza Magnética
+ | Este ejercicio permite establecer la relación entre la corriente de alimentación del solenoide y la fuerza de atracción generada sobre la partícula.
+ | Paso 1: Densidad de espiras
+ | n=N/L=1000/0.1=10000 espiras/m 
+ | Paso 2: Cálculo del campo magnético [IMAGEN]
+ | 
+ | Corriente (A)
+ | B (T)
+ | 1
+ | 0.0126
+ | 2
+ | 0.0251
+ | 3
+ | 0.0377
+ | Paso 3: Cálculo del gradiente del campo magnético [IMAGEN]
+ | 
+ | I (A)
+ | B²
+ | ∇(B²) (T²/m)
+ | 1
+ | 1.59×10⁻⁴
+ | 0.0159
+ | 2
+ | 6.30×10⁻⁴
+ | 0.0630
+ | 3
+ | 1.42×10⁻³
+ | 0.142
+ | 
+ | Paso 4: Cálculo de la fuerza magnética [IMAGEN]
+ | 
+ | Corriente (A)
+ | Fm (N)
+ | 1
+ | 2.64×10⁻⁵
+ | 2
+ | 1.05×10⁻⁴
+ | 3
+ | 2.36×10⁻⁴
+ | 
+ | Análisis: Los resultados confirman que la fuerza magnética aumenta cuadráticamente con la corriente. Este comportamiento es consistente con la teoría electromagnética, donde F_m∝I^2 .
+ | Ejercicio 2 – Influencia de la Distancia de la Partícula
+ | El segundo ejercicio evalúa cómo disminuye la fuerza de atracción conforme la partícula se aleja de la bobina.
+ | Paso 1: Disminución del campo con la distancia Se considera que el campo se reduce exponencialmente con la distancia. Para una distancia de 1 cm, el campo se reduce al 50%, y a 1.5 cm, al 20%.
+ | Paso 2: Cálculo del nuevo campo magnético y fuerza [IMAGEN]
+ | Análisis: Al aumentar la distancia de 1 cm a 1.5 cm, la fuerza se reduce en más del 90%. Esto indica que la bobina debe situarse lo más cerca posible del flujo de partículas para lograr una recolección eficiente.
+ | Ejercicio 3 – Validación de la Simulación vs. Modelo Analítico
+ | Se comparan los resultados teóricos con los obtenidos por simulación numérica en COMSOL Multiphysics. Los valores simulados provienen del módulo Magnetic Fields (mf) mediante un análisis estacionario.
+ | 
+ | Corriente (A)
+ | F_m Teórico (N)
+ | F_m Simulado (N)
+ | Error (%)
+ | 1
+ | 2.64×10⁻⁵
+ | 2.55×10⁻⁵
+ | 3.4
+ | 2
+ | 1.05×10⁻⁴
+ | 1.01×10⁻⁴
+ | 3.8
+ | 3
+ | 2.36×10⁻⁴
+ | 2.30×10⁻⁴
+ | 2.5
+ | Conclusión del análisis: El error promedio menor al 5% demuestra que el modelo analítico y la simulación son coherentes. Esto valida el procedimiento y la precisión del software para modelar el comportamiento del sistema.
+ | 
+ | Procedimiento
+ | El procedimiento metodológico se estructura en siete etapas interconectadas que garantizan la coherencia entre el modelo teórico, la simulación y la validación de resultados:
+ | Definición de parámetros magnéticos: Se seleccionan los valores de susceptibilidad (χ_m), permeabilidad (μ_0) y corriente (I) considerando condiciones de laboratorio seguras. Estos parámetros determinan la fuerza máxima esperada.
+ | Construcción del modelo geométrico: Se modela un solenoide de cobre de 0.1 m de longitud con núcleo de aire. Se agrega un dominio de agua y una partícula paramagnética esférica. Las dimensiones y posiciones se ajustan según los valores del Ejercicio 2.
+ | Configuración del análisis numérico: En COMSOL se emplea el módulo Magnetic Fields (mf) bajo régimen estacionario. Se aplica corriente continua de 1 a 3 A. El mallado es refinado cerca de la bobina y la partícula para obtener un gradiente de campo preciso.
+ | Cálculo del campo magnético y gradiente: El software resuelve las ecuaciones de Maxwell y genera un mapa de distribución de B. A partir de este campo se calcula ∇(B²), el cual determina las zonas de mayor atracción.
+ | Evaluación de la fuerza magnética: Se aplica la expresión. [IMAGEN]
+ | Validación de resultados: Los valores simulados se comparan con los analíticos obtenidos en el Ejercicio 1. Si el error relativo es menor al 10%, el modelo se considera validado. En este caso, el error fue &lt;5%, demostrando consistencia teórica.
+ | Optimización geométrica: Se ajustan la cantidad de espiras, la separación entre bobinas y el diámetro del solenoide para maximizar el gradiente magnético. También se estudia la influencia del material del núcleo y el consumo energético asociado.
+ | Conclusión general del procedimiento: El desarrollo paso a paso confirma la viabilidad física del sistema. La metodología descrita puede replicarse para prototipos experimentales. Los ejercicios demostraron que el dispositivo, operando entre 2 y 3 A, genera una fuerza magnética capaz de superar el peso de partículas de microplásticos recubiertos, abriendo la posibilidad de un diseño funcional para remoción electromagnética en medios acuosos.
+ | 
+ | 
+ | 
+ | 
+ | 
+ | 
+Heading2 | Bibliografía
+ | Las siguientes referencias han sido utilizadas en la elaboración de este proyecto.
+ | 
+ | Ojeda-López, R., &amp; Martínez-García, A. (2025). Microplásticos y nanoplásticos: remoción por coagulación y flotación magnética. Revista Internacional de Contaminación Ambiental, 41, 10-22.
+ | 
+ | El-Safty, S. A., El-Safty, E., &amp; Taha, M. (2020). Magnetic Nanomaterials for Environmental Cleanup and Wastewater Treatment. En A. H. G. Al-Othman &amp; A. H.
+ | M. Al-Othman (Eds.), Nanomaterials and the Environment (pp. 1–28). Springer.
+ | 
+ | Nomura, N., Mishima, F., &amp; Nishijima, S. (2022). Separation of microplastics from sea water by means of electromagnetic force. IEEE Transactions on Applied Superconductivity, 32(6).
+ | 
+ | Zhang, S., Shi, C., Nie, Y., Xing, B., Wen, X., &amp; Cheng, S. (2023). Separation experiment and mechanism study on PVC microplastics removal from aqueous solutions using high-gradient magnetic filter. Journal of Water Process Engineering, 51, 103495.
+ | 
+ | Gaß, H., Kloos, T. M., Höfling, A., Müller, L., Rockmann, L., Schubert, D. W., &amp; Halik, M. (2024). Magnetic removal of micro- and nanoplastics from water—from 100 nm to 100 µm debris size. Small, 20(10), 2305467.
+ | 
+ | 
+ | 

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulador del Separador Electromagnético | Grupo 7 - UTP</title>
+  <!-- primero los estilos propios y después Tailwind, para que las utilidades (text-xs, py-1.5…) tengan prioridad, como con el CDN -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <script src="js/vendor/chart.umd.js"></script>
+  <script src="js/vendor/exceljs.min.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+  <!-- Íconos: Lucide (https://lucide.dev, licencia ISC), incrustados para funcionar sin internet -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-file-spreadsheet" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /> <path d="M14 2v4a2 2 0 0 0 2 2h4" /> <path d="M8 13h2" /> <path d="M14 13h2" /> <path d="M8 17h2" /> <path d="M14 17h2" /></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" /> <circle cx="12" cy="13" r="3" /></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /> <path d="M22 21v-2a4 4 0 0 0-3-3.87" /> <path d="M16 3.13a4 4 0 0 1 0 7.75" /></symbol>
+    <symbol id="i-microscope" viewBox="0 0 24 24"><path d="M6 18h8" /> <path d="M3 22h18" /> <path d="M14 22a7 7 0 1 0 0-14h-1" /> <path d="M9 14h2" /> <path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z" /> <path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3" /></symbol>
+    <symbol id="i-chart-spline" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /> <path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7" /></symbol>
+    <symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="m9 12 2 2 4-4" /></symbol>
+    <symbol id="i-sigma" viewBox="0 0 24 24"><path d="M18 7V5a1 1 0 0 0-1-1H6.5a.5.5 0 0 0-.4.8l4.5 6a2 2 0 0 1 0 2.4l-4.5 6a.5.5 0 0 0 .4.8H17a1 1 0 0 0 1-1v-2" /></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1" /> <rect x="6" y="4" width="4" height="16" rx="1" /></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3" /></symbol>
+    <symbol id="i-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <polyline points="7 10 12 15 17 10" /> <line x1="12" x2="12" y1="15" y2="3" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+    <symbol id="i-triangle-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></symbol>
+    <symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3" /> <path d="M21 8V5a2 2 0 0 0-2-2h-3" /> <path d="M3 16v3a2 2 0 0 0 2 2h3" /> <path d="M16 21h3a2 2 0 0 0 2-2v-3" /></symbol>
+    <symbol id="i-minimize" viewBox="0 0 24 24"><path d="M8 3v3a2 2 0 0 1-2 2H3" /> <path d="M21 8h-3a2 2 0 0 1-2-2V3" /> <path d="M3 16h3a2 2 0 0 1 2 2v3" /> <path d="M16 21v-3a2 2 0 0 1 2-2h3" /></symbol>
+    <symbol id="i-magnet" viewBox="0 0 24 24"><path d="m6 15-4-4 6.75-6.77a7.79 7.79 0 0 1 11 11L13 22l-4-4 6.39-6.36a2.14 2.14 0 0 0-3-3L6 15" /> <path d="m5 8 4 4" /> <path d="m12 15 4 4" /></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /> <path d="m14.5 12.5 2-2" /> <path d="m11.5 9.5 2-2" /> <path d="m8.5 6.5 2-2" /> <path d="m17.5 15.5 2-2" /></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4" /> <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol>
+    <symbol id="i-sliders-horizontal" viewBox="0 0 24 24"><line x1="21" x2="14" y1="4" y2="4" /> <line x1="10" x2="3" y1="4" y2="4" /> <line x1="21" x2="12" y1="12" y2="12" /> <line x1="8" x2="3" y1="12" y2="12" /> <line x1="21" x2="16" y1="20" y2="20" /> <line x1="12" x2="3" y1="20" y2="20" /> <line x1="14" x2="14" y1="2" y2="6" /> <line x1="8" x2="8" y1="10" y2="14" /> <line x1="16" x2="16" y1="18" y2="22" /></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol>
+    <symbol id="i-mouse-pointer-click" viewBox="0 0 24 24"><path d="M14 4.1 12 6" /> <path d="m5.1 8-2.9-.8" /> <path d="m6 12-1.9 2" /> <path d="M7.2 2.2 8 5.1" /> <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" /></symbol>
+    <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /> <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /> <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /></symbol>
+    <symbol id="i-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1" /> <path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z" /> <path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z" /></symbol>
+  </svg>
+
+  <!-- ==================== CABECERA ==================== -->
+  <header class="border-b border-slate-200 bg-white/95 backdrop-blur-md sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="bg-red-600 text-white font-extrabold px-2.5 py-1 rounded text-sm tracking-wider">UTP</div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-bold text-slate-900 tracking-tight">Separador electromagnético de microplásticos</h1>
+            <span class="px-2 py-0.5 text-xs font-semibold rounded bg-sky-100 text-sky-800 border border-sky-300">Grupo 7</span>
+          </div>
+          <p class="text-xs text-slate-500">Fundamentos de Electromagnetismo (100000S2I4) • Docente: Willians Cristhian Cruz Olano</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="btnExportCSV" title="Descargar los resultados en un libro de Excel (.xlsx)" class="btn-secondary text-xs sm:text-sm"><svg class="ic" aria-hidden="true"><use href="#i-file-spreadsheet"/></svg> Exportar Excel</button>
+        <button id="btnCaptureCanvas" class="btn-primary text-xs sm:text-sm"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg> Capturar imagen</button>
+        <button id="btnIntegrantes" class="btn-secondary text-xs"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg> Integrantes</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== INDICADORES ==================== -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 pt-5 pb-2">
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+      <div class="kpi-card">
+        <div class="kpi-label"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-magnet"/></svg>Campo B en el eje</div>
+        <div class="mt-1 text-xl sm:text-2xl font-bold font-mono text-slate-900" id="kpiB">–</div>
+        <div class="text-[11px] text-slate-500 font-mono" id="kpiGrad">–</div>
+      </div>
+      <div class="kpi-card kpi-emerald">
+        <div class="kpi-label"><svg class="ic text-emerald-600" aria-hidden="true"><use href="#i-zap"/></svg>Fuerza magnética F</div>
+        <div class="mt-1 text-xl sm:text-2xl font-bold font-mono text-emerald-700" id="kpiF">–</div>
+        <div class="text-[11px] font-mono font-semibold" id="kpiRatio">–</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-ruler"/></svg>Distancia de captura</div>
+        <div class="mt-1 text-xl sm:text-2xl font-bold font-mono text-sky-700" id="kpiDcap">–</div>
+        <div class="text-[11px] text-slate-500">máxima d con F ≥ peso</div>
+      </div>
+      <div class="kpi-card kpi-amber">
+        <div class="kpi-label"><svg class="ic text-amber-600" aria-hidden="true"><use href="#i-gauge"/></svg>Potencia (P = I²R)</div>
+        <div class="mt-1 text-xl sm:text-2xl font-bold font-mono text-amber-700" id="kpiPot">–</div>
+        <div class="text-[11px] text-slate-500 font-mono" id="kpiVR">–</div>
+      </div>
+      <div class="kpi-card kpi-rose col-span-2 sm:col-span-1">
+        <div class="kpi-label"><svg class="ic text-rose-600" aria-hidden="true"><use href="#i-circle-check"/></svg>Partículas capturadas</div>
+        <div class="mt-1 text-xl sm:text-2xl font-bold font-mono text-rose-700" id="kpiRem">–</div>
+        <div class="text-[11px] text-slate-500 font-mono" id="kpiCount">–</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-4">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+      <!-- ==================== CONTROLES ==================== -->
+      <aside class="lg:col-span-4 space-y-5">
+        <div class="glass-panel p-5">
+          <div class="flex items-center justify-between pb-3 border-b border-slate-200 gap-2 flex-wrap">
+            <h2 class="text-sm font-bold uppercase tracking-wider text-slate-800 flex items-center gap-2"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-sliders-horizontal"/></svg>Parámetros</h2>
+            <div id="badgeEstado" class="badge">–</div>
+          </div>
+
+          <div class="pt-4">
+            <div class="text-xs font-semibold text-slate-700 mb-2">Configuración del electroimán</div>
+            <div class="grid grid-cols-3 gap-2" id="escButtons">
+              <button data-esc="A" class="esc-btn">Núcleo<br>de aire</button>
+              <button data-esc="B" class="esc-btn">Núcleo<br>de hierro</button>
+              <button data-esc="C" class="esc-btn">Hierro con<br>punta cónica</button>
+            </div>
+            <div id="avisoSat" class="hidden mt-2 text-[11px] p-2 rounded bg-amber-50 border border-amber-300 text-amber-800"></div>
+          </div>
+
+          <div class="space-y-4 pt-4">
+            <div class="ctrl">
+              <div class="ctrl-head"><label for="sI">Corriente I</label><span id="vI" class="text-sky-700">–</span></div>
+              <input type="range" id="sI" min="0" max="4" step="0.05" value="2">
+              <div class="ctrl-foot"><span>0 A</span><span>casos del paper: 1, 2 y 3 A</span><span>4 A</span></div>
+            </div>
+            <div class="ctrl">
+              <div class="ctrl-head"><label for="sD">Distancia de análisis d (bajo la cara)</label><span id="vD" class="text-amber-700">–</span></div>
+              <input type="range" id="sD" min="2" max="40" step="0.5" value="10">
+              <div class="ctrl-foot"><span>2 mm</span><span>caso base: 10 mm</span><span>40 mm</span></div>
+            </div>
+            <div class="ctrl">
+              <div class="ctrl-head"><label for="sN">Número de espiras N</label><span id="vN" class="text-purple-700">–</span></div>
+              <input type="range" id="sN" min="200" max="2000" step="50" value="1000">
+              <div class="ctrl-foot"><span>200</span><span>diseño: 1000 (AWG 20)</span><span>2000</span></div>
+            </div>
+            <div class="ctrl">
+              <div class="ctrl-head"><label for="sChi">Susceptibilidad χ (plástico + Fe₃O₄)</label><span id="vChi" class="text-emerald-700">–</span></div>
+              <input type="range" id="sChi" min="0.1" max="1.5" step="0.05" value="0.5">
+              <div class="ctrl-foot"><span>0.1</span><span>diseño: 0.5</span><span>1.5</span></div>
+            </div>
+            <div class="ctrl">
+              <div class="ctrl-head"><label for="sR">Radio de la partícula</label><span id="vR" class="text-rose-700">–</span></div>
+              <input type="range" id="sR" min="0.1" max="2" step="0.05" value="1">
+              <div class="ctrl-foot"><span>0.1 mm</span><span>cambia la velocidad, no la captura</span><span>2 mm</span></div>
+            </div>
+            <div class="ctrl">
+              <div class="ctrl-head"><label for="sRho">Densidad de la partícula</label><span id="vRho" class="text-slate-700">–</span></div>
+              <input type="range" id="sRho" min="1010" max="1400" step="10" value="1200">
+              <div class="ctrl-foot"><span>1010</span><span>diseño: 1200 kg/m³</span><span>1400</span></div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-200">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">Casos del paper (I = 2 A, d = 10 mm)</div>
+            <div class="grid grid-cols-2 gap-2">
+              <button data-preset="A2" class="btn-secondary text-[11px] py-1.5 justify-start">A · Núcleo de aire</button>
+              <button data-preset="B2" class="btn-secondary text-[11px] py-1.5 justify-start">B · Núcleo de hierro</button>
+              <button data-preset="C2" class="btn-secondary text-[11px] py-1.5 justify-start">C · Punta cónica</button>
+              <button data-preset="base" class="btn-secondary text-[11px] py-1.5 justify-start"><svg class="ic" aria-hidden="true"><use href="#i-rotate-ccw"/></svg> Restablecer todo</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel p-4 text-xs text-slate-600 space-y-2">
+          <div class="font-bold text-slate-800 flex items-center gap-2"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-info"/></svg>¿Qué se está simulando?</div>
+          <p>El campo magnético no se calcula con una fórmula aproximada: es el resultado de la <strong>simulación por elementos finitos</strong> del proyecto (Python + scikit-fem), validada con la solución analítica y con <strong>FEMM 4.2</strong>.</p>
+          <p>La partícula sube cuando la fuerza <span class="font-mono">F = (χV/2μ₀)∇(B²)</span> supera su peso aparente. La línea verde marca esa zona. Fuera de ella la partícula se hunde.</p>
+          <p class="text-[11px] text-slate-500 flex items-center gap-1.5"><svg class="ic" aria-hidden="true"><use href="#i-mouse-pointer-click"/></svg>Pase el mouse por el agua para medir B y F en ese punto; haga clic para agitarla.</p>
+          <p class="text-[11px] text-slate-500">Atajos: <kbd>Espacio</kbd> pausa · <kbd>R</kbd> reinicia · <kbd>F</kbd> pantalla completa · <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> configuración.</p>
+        </div>
+      </aside>
+
+      <!-- ==================== ÁREA CENTRAL ==================== -->
+      <section class="lg:col-span-8 space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-200 pb-2 flex-wrap gap-2">
+          <div class="flex items-center gap-1 bg-slate-200/70 p-1 rounded-lg flex-wrap">
+            <button class="tab-btn active" data-tab="tab-sim"><svg class="ic" aria-hidden="true"><use href="#i-microscope"/></svg> Simulación</button>
+            <button class="tab-btn" data-tab="tab-charts"><svg class="ic" aria-hidden="true"><use href="#i-chart-spline"/></svg> Gráficas</button>
+            <button class="tab-btn" data-tab="tab-validation"><svg class="ic" aria-hidden="true"><use href="#i-circle-check"/></svg> Validación</button>
+            <button class="tab-btn" data-tab="tab-formulas"><svg class="ic" aria-hidden="true"><use href="#i-sigma"/></svg> Ecuaciones</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button id="btnTogglePlay" class="btn-primary text-xs py-1.5 px-3"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg> Pausar</button>
+            <button id="btnReset" class="btn-secondary text-xs py-1.5 px-3"><svg class="ic" aria-hidden="true"><use href="#i-rotate-ccw"/></svg> Reiniciar partículas</button>
+          </div>
+        </div>
+
+        <!-- Simulación -->
+        <div id="tab-sim" class="tab-content space-y-3">
+          <div class="canvas-container"><canvas id="simCanvas"></canvas></div>
+          <div class="glass-panel p-3 flex flex-wrap items-center justify-between gap-3 text-xs">
+            <div class="flex items-center gap-4 flex-wrap">
+              <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="chkHeat" checked> Mapa de |B|</label>
+              <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="chkLines" checked> Líneas de campo</label>
+              <label class="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="chkZone" checked> Zona de captura</label>
+            </div>
+            <div class="flex items-center gap-3">
+            <button id="btnFull" class="btn-secondary text-xs py-1 px-2.5" title="Ver la simulación en pantalla completa (Esc para salir)"><svg class="ic" aria-hidden="true"><use href="#i-maximize"/></svg> Pantalla completa</button>
+            <label class="flex items-center gap-2">Cámara lenta
+              <select id="selLenta" class="border border-slate-300 rounded px-1 py-0.5 bg-white">
+                <option value="5">×5</option><option value="10">×10</option><option value="20" selected>×20</option><option value="50">×50</option>
+              </select>
+            </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gráficas -->
+        <div id="tab-charts" class="tab-content hidden space-y-6">
+          <div class="glass-panel p-5">
+            <div class="chart-head">
+              <div>
+                <h3 class="chart-title"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-chart-spline"/></svg>Fuerza magnética vs. corriente</h3>
+                <p class="chart-sub" id="chartCurrentSubtitle"></p>
+              </div>
+              <button data-dl="corriente" data-name="Fuerza_vs_corriente_Grupo7.png" class="btn-secondary text-xs"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> PNG</button>
+            </div>
+            <div class="h-64 sm:h-72"><canvas id="chartForceCurrent"></canvas></div>
+          </div>
+          <div class="glass-panel p-5">
+            <div class="chart-head">
+              <div>
+                <h3 class="chart-title"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-chart-spline"/></svg>Fuerza magnética vs. distancia</h3>
+                <p class="chart-sub" id="chartDistanceSubtitle"></p>
+              </div>
+              <button data-dl="distancia" data-name="Fuerza_vs_distancia_Grupo7.png" class="btn-secondary text-xs"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> PNG</button>
+            </div>
+            <div class="h-64 sm:h-72"><canvas id="chartForceDistance"></canvas></div>
+          </div>
+          <div class="glass-panel p-5">
+            <div class="chart-head">
+              <div>
+                <h3 class="chart-title"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-chart-spline"/></svg>Potencia disipada en la bobina</h3>
+                <p class="chart-sub">R de la bobina calculada por FEMM (alambre AWG 20); se escala con el número de espiras.</p>
+              </div>
+              <button data-dl="potencia" data-name="Potencia_vs_corriente_Grupo7.png" class="btn-secondary text-xs"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> PNG</button>
+            </div>
+            <div class="h-56 sm:h-64"><canvas id="chartPowerCurrent"></canvas></div>
+          </div>
+        </div>
+
+        <!-- Validación -->
+        <div id="tab-validation" class="tab-content hidden space-y-4">
+          <div class="glass-panel p-5 space-y-3">
+            <h3 class="chart-title"><svg class="ic text-emerald-600" aria-hidden="true"><use href="#i-circle-check"/></svg>Validación 1: simulación FEM vs. solución analítica</h3>
+            <p class="chart-sub">Núcleo de aire, d = 10 mm. La bobina sin núcleo tiene solución exacta (suma de espiras), así que sirve para comprobar el modelo numérico.</p>
+            <div class="overflow-x-auto border border-slate-200 rounded-lg">
+              <table class="tabla">
+                <thead><tr><th>I</th><th>B analítico</th><th>B FEM</th><th>Error B</th><th>F analítica</th><th>F FEM</th><th>Error F</th></tr></thead>
+                <tbody id="tablaVal1"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="glass-panel p-5 space-y-3">
+            <h3 class="chart-title"><svg class="ic text-emerald-600" aria-hidden="true"><use href="#i-circle-check"/></svg>Validación 2: simulación en Python vs. FEMM 4.2</h3>
+            <p class="chart-sub">Las tres configuraciones a I = 2 A, resueltas con dos programas de elementos finitos independientes.</p>
+            <div class="overflow-x-auto border border-slate-200 rounded-lg">
+              <table class="tabla">
+                <thead><tr><th>Configuración</th><th>d</th><th>F Python (scikit-fem)</th><th>F FEMM 4.2</th><th>Diferencia</th></tr></thead>
+                <tbody id="tablaVal2"></tbody>
+              </table>
+            </div>
+            <div class="p-3 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700 space-y-1">
+              <p><strong>Software usado:</strong> el campo se resolvió con software libre (Python/scikit-fem y FEMM 4.2) porque el grupo no tiene licencia de COMSOL ni de ANSYS. Las dos herramientas resuelven las mismas ecuaciones de Maxwell en forma axisimétrica.</p>
+              <p id="resumenVal"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ecuaciones -->
+        <div id="tab-formulas" class="tab-content hidden">
+          <div class="glass-panel p-5 space-y-4">
+            <div class="border-b border-slate-200 pb-3">
+              <h3 class="text-base font-bold text-slate-900 flex items-center gap-2"><svg class="ic text-sky-600" aria-hidden="true"><use href="#i-atom"/></svg>Modelo físico</h3>
+              <p class="text-xs text-slate-500 mt-1">Las mismas ecuaciones del paper, en unidades del SI.</p>
+            </div>
+            <div class="eq-box">
+              <div class="eq-title text-sky-800">1. Fuerza sobre una partícula paramagnética</div>
+              <div class="eq">F = (χ·V / 2μ₀) · ∇(B²) &nbsp;&nbsp;→ sobre el eje: &nbsp;F = (χ·V / μ₀) · B · dB/dz</div>
+              <p>La fuerza no depende del valor de B sino de cuánto cambia B² en el espacio: en un campo uniforme no hay fuerza neta.</p>
+            </div>
+            <div class="eq-box">
+              <div class="eq-title text-amber-800">2. Campo de una bobina finita (validación, núcleo de aire)</div>
+              <div class="eq">B(d) = (μ₀ J / 2) ∫ [ (d+L)/√((d+L)²+a²) − d/√(d²+a²) ] da, &nbsp;&nbsp;J = N·I / ((R₂−R₁)·L)</div>
+              <p>La fórmula del solenoide infinito B = μ₀nI solo vale en el centro de una bobina larga. En la cara el campo es la mitad y cae rápido con la distancia. Con núcleo de hierro no hay fórmula sencilla, por eso se usa el método de elementos finitos.</p>
+            </div>
+            <div class="eq-box">
+              <div class="eq-title text-purple-800">3. Formulación por elementos finitos (axisimétrica)</div>
+              <div class="eq">−∇·( (1/μ₀μᵣ) ∇ψ / r ) = J, &nbsp;&nbsp;ψ = r·A<sub>φ</sub>, &nbsp;&nbsp;B<sub>r</sub> = −(1/r)∂ψ/∂z, &nbsp;B<sub>z</sub> = (1/r)∂ψ/∂r</div>
+              <p>Hierro dulce con μᵣ = 1000 (lineal). Por ser lineal, B es proporcional a N·I y la fuerza a (N·I)².</p>
+            </div>
+            <div class="eq-box">
+              <div class="eq-title text-emerald-800">4. Condición de captura</div>
+              <div class="eq">F ≥ (ρₚ − ρ_agua)·V·g &nbsp;&nbsp;⇔&nbsp;&nbsp; B · dB/dz ≥ μ₀ (ρₚ − ρ_agua) g / χ</div>
+              <p>El volumen V se cancela: <strong>que la partícula se capture no depende de su tamaño</strong>, solo de χ, de la densidad y del campo. El tamaño sí cambia la velocidad con la que sube.</p>
+            </div>
+            <div class="eq-box">
+              <div class="eq-title text-rose-800">5. Movimiento en el agua</div>
+              <div class="eq">|F_neta| = 6πηrv · (1 + 0.15 Re<sup>0.687</sup>), &nbsp;&nbsp;Re = 2rρv/η</div>
+              <p>Cada partícula avanza a su velocidad terminal (arrastre de Schiller–Naumann). Para partículas de 1 mm la velocidad es de unos centímetros por segundo, por eso la animación va en cámara lenta.</p>
+            </div>
+            <div class="eq-box">
+              <div class="eq-title text-slate-800">6. Potencia</div>
+              <div class="eq">P = I² R, &nbsp;&nbsp;V = I R</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ==================== INTEGRANTES ==================== -->
+  <div id="modalIntegrantes" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-4">
+    <div class="glass-panel max-w-lg w-full p-6 space-y-4">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-200">
+        <h3 class="text-base font-bold text-slate-900">Grupo N° 7</h3>
+        <button data-close class="text-slate-400 hover:text-slate-600 text-lg" aria-label="Cerrar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <ul class="text-xs space-y-1.5 pl-2 font-mono text-slate-800">
+        <li>Cerdan Diaz, Roy</li>
+        <li>Espinoza Quijano, Gabriel Antony</li>
+        <li>Gonzaga Mautino, Jasselin Milley</li>
+        <li>Mamani Arriola, Gabriel Alexis</li>
+        <li>Morales Vilchez, Nehemias Esteban</li>
+        <li>Querevalú Temoche, Hammer Santiago</li>
+        <li>Salas Janampa, Jhasury Cecilia</li>
+        <li>Varillas Sanchez, Milagros Roxanna</li>
+      </ul>
+      <div class="pt-3 border-t border-slate-200 text-[11px] text-slate-500">
+        <strong>Docente:</strong> Cruz Olano, Willians Cristhian<br>
+        <strong>Proyecto:</strong> Diseño y simulación de un electroimán con núcleo ferromagnético que captura microplásticos magnetizados en agua.
+      </div>
+      <div class="flex justify-end"><button data-close class="btn-primary text-xs">Cerrar</button></div>
+    </div>
+  </div>
+
+  <script src="js/datos_fem.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/simulation.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
